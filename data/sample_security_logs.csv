@@ -1,0 +1,30 @@
+timestamp,user,source_ip,event_type,status,description
+2026-08-13 09:15:02,alice,192.168.1.10,LOGIN,SUCCESS,User login successful
+2026-08-13 09:17:21,bob,192.168.1.11,LOGIN,SUCCESS,User login successful
+2026-08-13 09:20:45,charlie,192.168.1.12,LOGIN,SUCCESS,User login successful
+2026-08-13 09:24:10,alice,192.168.1.10,LOGOUT,SUCCESS,User logout successful
+2026-08-13 09:26:33,bob,192.168.1.11,FILE_ACCESS,SUCCESS,User accessed shared document
+2026-08-13 09:28:51,charlie,192.168.1.12,LOGIN,FAILED,Invalid password
+2026-08-13 09:29:14,charlie,192.168.1.12,LOGIN,SUCCESS,User login successful
+2026-08-13 09:32:05,admin,192.168.1.5,PRIVILEGE_CHANGE,SUCCESS,Administrative privilege granted
+2026-08-13 09:35:42,alice,192.168.1.10,FILE_ACCESS,SUCCESS,User accessed project file
+2026-08-13 09:40:18,bob,192.168.1.11,LOGOUT,SUCCESS,User logout successful
+2026-08-13 10:01:02,unknown,203.0.113.50,LOGIN,FAILED,Invalid password
+2026-08-13 10:01:15,unknown,203.0.113.50,LOGIN,FAILED,Invalid password
+2026-08-13 10:01:29,unknown,203.0.113.50,LOGIN,FAILED,Invalid password
+2026-08-13 10:01:44,unknown,203.0.113.50,LOGIN,FAILED,Invalid password
+2026-08-13 10:01:58,unknown,203.0.113.50,LOGIN,FAILED,Invalid password
+2026-08-13 10:02:12,unknown,203.0.113.50,LOGIN,FAILED,Invalid password
+2026-08-13 10:05:31,admin,203.0.113.50,LOGIN,SUCCESS,Admin login from external IP
+2026-08-13 10:08:44,admin,203.0.113.50,PRIVILEGE_CHANGE,SUCCESS,Administrative privilege granted
+2026-08-13 10:12:03,alice,198.51.100.25,LOGIN,FAILED,Invalid password
+2026-08-13 10:12:20,alice,198.51.100.25,LOGIN,FAILED,Invalid password
+2026-08-13 10:12:37,alice,198.51.100.25,LOGIN,FAILED,Invalid password
+2026-08-13 10:12:55,alice,198.51.100.25,LOGIN,SUCCESS,User login successful
+2026-08-13 10:15:22,bob,192.168.1.11,FILE_ACCESS,SUCCESS,User accessed shared document
+2026-08-13 10:18:49,charlie,192.168.1.12,LOGOUT,SUCCESS,User logout successful
+2026-08-13 10:22:16,admin,192.168.1.5,LOGIN,SUCCESS,Admin login successful
+2026-08-13 10:25:40,admin,192.168.1.5,FILE_ACCESS,SUCCESS,Admin accessed security configuration
+2026-08-13 10:30:11,unknown,203.0.113.50,LOGIN,FAILED,Invalid password
+2026-08-13 10:30:27,unknown,203.0.113.50,LOGIN,FAILED,Invalid password
+2026-08-13 10:30:43,unknown,203.0.113.50,LOGIN,FAILED,Invalid password
